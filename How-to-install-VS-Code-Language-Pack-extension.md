@@ -2,7 +2,8 @@
 ### Install Visual Studio Code version 1.20 or higher from https://code.visualstudio.com/
 ### Search and install language pack in extension manager.
 1. Launch extension manager by clicking menu View->Extensions. See more information of [extension installation](https://code.visualstudio.com/docs/editor/extension-gallery) in docs.
-![vscode extension](https://github.com/Microsoft/vscode-loc/blob/master/media/vscode_extension_manager.PNG)
+
+   ![vscode extension](https://github.com/Microsoft/vscode-loc/blob/master/media/vscode_extension_manager.PNG)
 2. Search English language pack name. Click install button.
 
    ![vscode extension install](https://github.com/Microsoft/vscode-loc/blob/master/media/vscode_install_languagepack.PNG)
