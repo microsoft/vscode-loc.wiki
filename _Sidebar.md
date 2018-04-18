@@ -8,4 +8,4 @@
 
 ## How to
  - [How to create language pack](https://github.com/Microsoft/vscode-loc/wiki/How-to-create-language-pack-extension)
- - [How to push to Marketplace]
+ - [How to push to Marketplace](https://github.com/Microsoft/vscode-loc/wiki/How-to-publish-to-Marketplace)
