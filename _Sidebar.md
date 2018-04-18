@@ -7,5 +7,5 @@
  - [Language scope]
 
 ## How to
- - [How to create language pack]
+ - [How to create language pack](https://github.com/Microsoft/vscode-loc/wiki/How-to-create-language-pack-extension)
  - [How to push to Marketplace]
