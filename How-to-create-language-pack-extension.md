@@ -16,7 +16,9 @@ Please complete all steps in Prerequisites section. Actions include but not limi
 ### 1. If your language is not available, make a copy of [vscode-language-pack-template](https://github.com/Microsoft/vscode-loc/tree/master/i18n/vscode-language-pack-ps) on local machine.
 * Name the folder as vscode-language-pack-[languageID]. See existing languages for reference.
 ### 2. Modify package.json and readme.md of your language
-
+* Reference existing languages for example.
+* Use VS Code to edit package.json in your language pack folder.
+![](https://github.com/Microsoft/vscode-loc/blob/master/media/vscode-language-pack-package-json.PNG)
 ## Update local language pack folder with latest translation
 ### 1. Get latest of vscode-loc repository
 * Run as Administrator of Command Prompt
@@ -43,6 +45,14 @@ code --install-extension [name of your extension.vsix]
 code --locale [the new locale id, e.g. tr]
 ```
 ### 3. Fix issues and repeat above steps if necessary.
+### 4. Commit and push changes to repository
+* `git add i18/vscode-language-pack[languageID]/*`
+* `git commit -m "message/description"`
+* `git push -u origin yourbranchname -vv`
+* Visit [vscode-loc](https://github.com/Microsoft/vscode-loc) and create pull request against master branch.
+
+## Need help
+* Please create a [new GitHub issue](https://github.com/Microsoft/vscode-loc/issuesnew)
 ## Next Step
-* See how to publish language pack extension in Marketplace
+* See [how to publish language pack extension in Marketplace topic](https://github.com/Microsoft/vscode-loc/wiki/How-to-publish-to-Marketplace)
 
