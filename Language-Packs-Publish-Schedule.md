@@ -4,9 +4,9 @@ Release of language packs follows Visual Studio Code release cadence. See [Visua
 
 We plan to publish new version 3 or 4 times in each release cycle for languages in scope.
 
-|Publish|Timing|Purpose|
-|--------|--------|--------|
-|**1**|Before End Game start|Testing|
-|**2**|End Game done day|Testing|
-|**3**|Release day + 1|Official Release|
-|**4**|On demand|If bug fix needed |
+|Publish|Timing|Purpose|Version|
+|--------|--------|--------|--------|
+|**1**|Mid of End Game week|Testing|Match Insiders version|
+|**2**|Mid of release week|Testing|Match Insiders version|
+|**3**|Release day + 1|Official Release|Match VS Code official version|
+|**4**|On demand|If bug fix needed |Match VS Code official version|
