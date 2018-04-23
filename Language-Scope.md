@@ -7,5 +7,5 @@ Microsoft now covering publish of below languages to the [VS Code Marketplace](h
 |**Portugese (Brazil)**|pt-br|Portugese (Brazil) (pt_BR) |Community
 |**Turkish**|tr|Turkish (tr)|Community
 
-We encourage community members to publish language pack of your language by yourself. See how to topic in the table of content in the right.
+We encourage community members to publish language pack of your language by yourself. See how to topics in the table of content on the right.
  
