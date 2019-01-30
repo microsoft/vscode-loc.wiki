@@ -1,7 +1,7 @@
 ## [Home](/Microsoft/vscode-loc/wiki)
 
 ## Project Management
- - [Publish schedule](https://github.com/Microsoft/vscode-loc/wiki/Language-Packs-Publish-Schedule)
+ - [Publishing Schedule](https://github.com/Microsoft/vscode-loc/wiki/Language-Packs-Publish-Schedule)
  - [Branch Management](https://github.com/Microsoft/vscode-loc/wiki/Language-Packs-Branch-Management)
  - [Versioning](https://github.com/Microsoft/vscode-loc/wiki/Language-Packs-Versioning)
  - [Language Scope](https://github.com/Microsoft/vscode-loc/wiki/Language-Scope)
