@@ -7,9 +7,8 @@ Please complete all steps in Prerequisites section. Actions include but not limi
 * Install Yarn.
 * Install Python.
 * Install C/C++ compiler tool chain.
-### 2. Get and setup Transifex API token environment variable
-* Get a Transifex API token from [https://www.transifex.com/user/settings/api](https://www.transifex.com/user/settings/api) that has access to projects `vscode-editor`, `vscode-workbench` and `vscode-extensions`.
-* Set the API token to the environment variable `TRANSIFEX_API_TOKEN`.
+### 2. Get and setup MLCP (Microsoft Localization Community Platform)
+
 ### 3. Clone [vscode-loc](https://github.com/Microsoft/vscode-loc) repository
 
 ## Prepare language pack extension and package.json file.
