@@ -1,5 +1,7 @@
 ## One time local environment setup.
-### 1. Follow [VS Code how to contribute](https://github.com/Microsoft/vscode/wiki/How-to-Contribute#prerequisites) instruction to prepare machine.
+### 1. Clone [vscode](https://github.com/Microsoft/vscode) repository
+
+### 2. Follow [VS Code how to contribute](https://github.com/Microsoft/vscode/wiki/How-to-Contribute#prerequisites) instruction to prepare machine.
 Please complete all steps in Prerequisites section. Actions include but not limited to below.
 * Clone vscode repository.
 * Install Git.
@@ -7,29 +9,35 @@ Please complete all steps in Prerequisites section. Actions include but not limi
 * Install Yarn.
 * Install Python.
 * Install C/C++ compiler tool chain.
-### 2. Get and setup MLCP (Microsoft Localization Community Platform)
 
 ### 3. Clone [vscode-loc](https://github.com/Microsoft/vscode-loc) repository
 
 ## Prepare language pack extension and package.json file.
-### 1. If your language is not available, make a copy of [vscode-language-pack-template](https://github.com/Microsoft/vscode-loc/tree/master/i18n/vscode-language-pack-ps) on local machine.
+### 1. If your language is not available, make a copy of one existing language, for example [vscode-language-pack-de](https://github.com/microsoft/vscode-loc/tree/main/i18n/vscode-language-pack-de) in local clone.
 * Name the folder as vscode-language-pack-[languageID]. See existing languages for reference.
 ### 2. Modify package.json and readme.md of your language
 * Reference existing languages for example.
 * Use VS Code to edit package.json in your language pack folder.
 ![](https://github.com/Microsoft/vscode-loc/blob/master/media/vscode-language-pack-package-json.PNG)
-## Update local language pack folder with latest translation
-### 1. Get latest of vscode-loc repository
-* Run as Administrator of Command Prompt
-* Change directory to local **vscode-loc** repository
-* `git checkout master`
-* `git pull`
-* `git checkout -b yourbranchname`
-### 2. Pull translation from Transifex
+
+## Prepare source .xlf for translation process
+* run '**gulp vscode-translations-export**' to export strings from VSCode source code to .xlf.
+* Source .xlf can be found under 'vscode-translations-export' in same level with your vscode local clone.
+
+## Localize .xlf for your project
+* Get .xlf localized in the process and tool you choose.
+* After loc complete, organize files under 'vscode-translations-import/[languageID]'
+
+## Folder structure reference
+![](https://github.com/microsoft/vscode-loc/blob/main/media/vscodeimportexport.PNG)
+
+## Import translation to language pack
+### 1. Update local language pack folder (in vscode-loc) with latest translation (from vscode-translations-import)
 * Change directory to local **vscode** repository
 * `git checkout master`
 * `git pull`
 * `npm run update-localization-extension {path_to_lang_pack_ext}`
+* For example:  `npm run update-localization-extension -- --location ../vscodeloc/localization de`
 ## Build and test language pack extension vsix
 ### 1. Build vsix
 * Change directory to local **vscode-loc** repository
